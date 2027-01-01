@@ -1,4 +1,4 @@
-# 🚀 Commit 45 Challenge — Day 1
+# Commit 45 Challenge — Day 1
 
 <p align="left">
   <img src="https://img.shields.io/badge/Challenge-Commit%2045%20(TUF)-0F766E?style=for-the-badge" alt="Commit 45 Challenge" />
@@ -11,12 +11,12 @@
 
 ---
 
-## 📌 Day 1 Overview & Completion Proof
+## Day 1 Overview & Completion Proof
 
 <table>
   <tr>
     <td valign="top" width="60%">
-      <h3>📋 Session Details</h3>
+      <h3>Session Details</h3>
       <ul>
         <li><strong>Challenge:</strong> Commit 45 Challenge — takeUforward (TUF)</li>
         <li><strong>Challenge Window:</strong> Jan 1 – Feb 14, 2027 (45 Days)</li>
@@ -24,8 +24,7 @@
         <li><strong>Date:</strong> Friday, January 1, 2027</li>
         <li><strong>Handle:</strong> <code>@suhaniyadav</code></li>
         <li><strong>Topic Focus:</strong> Arrays — Boyer-Moore Voting &amp; Subarray DP / Kadane Variants</li>
-        <li><strong>Problems Solved:</strong> 4 / 4 ✅</li>
-        <li><strong>Completion Timeframe:</strong> 3:28 PM – 4:23 PM IST</li>
+        <li><strong>Problems Solved:</strong> 4 / 4</li>
         <li><strong>Leaderboard Standing:</strong> Top 42%</li>
         <li><strong>Language:</strong> C++</li>
       </ul>
@@ -33,31 +32,30 @@
     <td align="center" valign="middle" width="40%">
       <img src="./assets/day1-proof.png" alt="Commit 45 Day 1 Completion Proof Badge" width="230" />
       <br />
-      <sub>🏅 <strong>Day 1 Completion Proof</strong> • TUF Commit 45 (Top 42%)</sub>
+      <sub><strong>Day 1 Completion Proof</strong> • TUF Commit 45 (Top 42%)</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📊 Problems Tracker
+## Problems Tracker
 
-| # | Problem | Core Algorithm / Pattern | Time | Space | Solved At | Solution | Status |
-| :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
-| 1 | [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45) | Boyer-Moore Voting Algorithm | $O(n)$ | $O(1)$ | 3:28 PM | [C++](./01%20Majority%20Element%20I.cpp) | ✅ |
-| 2 | [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm?source=commit-45) | Kadane's Algorithm (Max Subarray Sum) | $O(n)$ | $O(1)$ | 3:31 PM | [C++](./02%20Kadane%27s%20Algorithm.cpp) | ✅ |
-| 3 | [Majority Element-II](https://takeuforward.org/practice/dsa/majority-element-ii?source=commit-45) | Extended Boyer-Moore Voting (2 Candidates) | $O(n)$ | $O(1)$ | 4:15 PM | [C++](./03%20Majority%20Element%20II.cpp) | ✅ |
-| 4 | [Maximum Product Subarray in an Array](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array?source=commit-45) | Track Running Max &amp; Min Product | $O(n)$ | $O(1)$ | 4:23 PM | [C++](./04%20Maximum%20Product%20Subarray%20in%20an%20Array.cpp) | ✅ |
+| # | Problem | Core Algorithm / Pattern | Time | Space | Solution | Status |
+| :-: | :--- | :--- | :-: | :-: | :-: | :-: |
+| 1 | [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45) | Boyer-Moore Voting Algorithm | $O(n)$ | $O(1)$ | [C++](./01%20Majority%20Element%20I.cpp) | Solved |
+| 2 | [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm?source=commit-45) | Kadane's Algorithm (Max Subarray Sum) | $O(n)$ | $O(1)$ | [C++](./02%20Kadane%27s%20Algorithm.cpp) | Solved |
+| 3 | [Majority Element-II](https://takeuforward.org/practice/dsa/majority-element-ii?source=commit-45) | Extended Boyer-Moore Voting (2 Candidates) | $O(n)$ | $O(1)$ | [C++](./03%20Majority%20Element%20II.cpp) | Solved |
+| 4 | [Maximum Product Subarray in an Array](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array?source=commit-45) | Track Running Max &amp; Min Product | $O(n)$ | $O(1)$ | [C++](./04%20Maximum%20Product%20Subarray%20in%20an%20Array.cpp) | Solved |
 
 ---
 
-## 🧠 Detailed Problem Breakdown
+## Detailed Problem Breakdown
 
 ### 1. Majority Element-I
 
 - **Problem Link:** [Solve on takeUforward](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45)
 - **Solution File:** [01 Majority Element I.cpp](./01%20Majority%20Element%20I.cpp)
-- **Solved At:** 3:28 PM IST
 
 #### Problem Summary
 Given an integer array `nums` of size `n`, return the majority element — the element that appears **strictly more than `⌊n / 2⌋` times**. The array is guaranteed to contain a majority element.
@@ -84,7 +82,6 @@ Given an integer array `nums` of size `n`, return the majority element — the e
 
 - **Problem Link:** [Solve on takeUforward](https://takeuforward.org/practice/dsa/kadane's-algorithm?source=commit-45)
 - **Solution File:** [02 Kadane's Algorithm.cpp](./02%20Kadane%27s%20Algorithm.cpp)
-- **Solved At:** 3:31 PM IST
 
 #### Problem Summary
 Given an integer array `nums`, find the **contiguous non-empty subarray** with the largest sum and return that maximum sum.
@@ -111,7 +108,6 @@ Given an integer array `nums`, find the **contiguous non-empty subarray** with t
 
 - **Problem Link:** [Solve on takeUforward](https://takeuforward.org/practice/dsa/majority-element-ii?source=commit-45)
 - **Solution File:** [03 Majority Element II.cpp](./03%20Majority%20Element%20II.cpp)
-- **Solved At:** 4:15 PM IST
 
 #### Problem Summary
 Given an integer array `nums` of size `n`, return **all elements** that appear **strictly more than `⌊n / 3⌋` times**.
@@ -139,7 +135,6 @@ Given an integer array `nums` of size `n`, return **all elements** that appear *
 
 - **Problem Link:** [Solve on takeUforward](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array?source=commit-45)
 - **Solution File:** [04 Maximum Product Subarray in an Array.cpp](./04%20Maximum%20Product%20Subarray%20in%20an%20Array.cpp)
-- **Solved At:** 4:23 PM IST
 
 #### Problem Summary
 Given an integer array `nums`, find the **contiguous non-empty subarray** that has the largest product and return that product.
@@ -163,7 +158,7 @@ Given an integer array `nums`, find the **contiguous non-empty subarray** that h
 
 ---
 
-## 📝 Day 1 Reflections & Key Takeaways
+## Day 1 Reflections & Key Takeaways
 
 - **Voting Cancellation Pattern:** Boyer-Moore generalizes cleanly from `> n / 2` (1 candidate) to `> n / 3` (2 candidates) — and in general `> n / k` (`k - 1` candidates), with a mandatory verification pass whenever existence is not guaranteed.
 - **Subarray State Transitions:** Extending Kadane's idea from **sum** to **product** simply requires tracking an extra state (`mini`) to handle sign inversions caused by negative numbers, while `max(nums[i], ...)` / `min(nums[i], ...)` naturally handle resets at zeros and all-negative inputs.
