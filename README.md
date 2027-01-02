@@ -2,7 +2,7 @@
 
 Tracking my 45-day DSA streak for the **takeUforward (TUF) Commit 45 Challenge** (Jan 1 – Feb 14, 2027) in **C++**.
 
-- **Handle:** `@suhaniyadavv`
+- **Handle:** `@suhaniyadav`
 - **Days Completed:** 2 / 45
 - **Problems Solved:** 8
 
