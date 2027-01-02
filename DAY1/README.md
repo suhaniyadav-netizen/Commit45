@@ -22,7 +22,7 @@
         <li><strong>Challenge Window:</strong> Jan 1 – Feb 14, 2027 (45 Days)</li>
         <li><strong>Day:</strong> Day 1 of 45</li>
         <li><strong>Date:</strong> Friday, January 1, 2027</li>
-        <li><strong>Handle:</strong> <code>@suhaniyadav</code></li>
+        <li><strong>Handle:</strong> <code>@suhaniyadavv</code></li>
         <li><strong>Topic Focus:</strong> Arrays — Boyer-Moore Voting &amp; Subarray DP / Kadane Variants</li>
         <li><strong>Problems Solved:</strong> 4 / 4</li>
         <li><strong>Leaderboard Standing:</strong> Top 42%</li>
