@@ -11,17 +11,31 @@
 
 ---
 
-## Day 1 Overview
+## Day 1 Overview & Completion Proof
 
-- **Challenge:** Commit 45 Challenge — takeUforward (TUF)
-- **Challenge Window:** Jan 1 – Feb 14, 2027 (45 Days)
-- **Day:** Day 1 of 45
-- **Date:** Friday, January 1, 2027
-- **Handle:** `@suhaniyadav`
-- **Topic Focus:** Arrays — Boyer-Moore Voting & Subarray DP / Kadane Variants
-- **Problems Solved:** 4 / 4
-- **Leaderboard Standing:** Top 42%
-- **Language:** C++
+<table>
+  <tr>
+    <td valign="top" width="60%">
+      <h3>Session Details</h3>
+      <ul>
+        <li><strong>Challenge:</strong> Commit 45 Challenge — takeUforward (TUF)</li>
+        <li><strong>Challenge Window:</strong> Jan 1 – Feb 14, 2027 (45 Days)</li>
+        <li><strong>Day:</strong> Day 1 of 45</li>
+        <li><strong>Date:</strong> Friday, January 1, 2027</li>
+        <li><strong>Handle:</strong> <code>@suhaniyadav</code></li>
+        <li><strong>Topic Focus:</strong> Arrays — Boyer-Moore Voting &amp; Subarray DP / Kadane Variants</li>
+        <li><strong>Problems Solved:</strong> 4 / 4</li>
+        <li><strong>Leaderboard Standing:</strong> Top 42%</li>
+        <li><strong>Language:</strong> C++</li>
+      </ul>
+    </td>
+    <td align="center" valign="middle" width="40%">
+      <img src="https://raw.githubusercontent.com/suhaniyadav-netizen/Commit45/media/day1-proof.png" alt="Commit 45 Day 1 Completion Proof Badge" width="230" />
+      <br />
+      <sub><strong>Day 1 Completion Proof</strong> • TUF Commit 45 (Top 42%)</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
