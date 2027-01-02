@@ -22,7 +22,7 @@
         <li><strong>Challenge Window:</strong> Jan 1 – Feb 14, 2027 (45 Days)</li>
         <li><strong>Day:</strong> Day 2 of 45</li>
         <li><strong>Date:</strong> Saturday, January 2, 2027</li>
-        <li><strong>Handle:</strong> <code>@suhaniyadav</code></li>
+        <li><strong>Handle:</strong> <code>@suhaniyadavv</code></li>
         <li><strong>Topic Focus:</strong> Arrays — Two/Three Pointers, K-Sum Deduplication &amp; Lexicographical Permutations</li>
         <li><strong>Problems Solved:</strong> 4 / 4</li>
         <li><strong>Leaderboard Standing:</strong> Top 20%</li>
