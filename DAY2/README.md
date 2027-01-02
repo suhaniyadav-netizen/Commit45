@@ -11,17 +11,31 @@
 
 ---
 
-## Day 2 Overview
+## Day 2 Overview & Completion Proof
 
-- **Challenge:** Commit 45 Challenge — takeUforward (TUF)
-- **Challenge Window:** Jan 1 – Feb 14, 2027 (45 Days)
-- **Day:** Day 2 of 45
-- **Date:** Saturday, January 2, 2027
-- **Handle:** `@suhaniyadav`
-- **Topic Focus:** Arrays — Two/Three Pointers, K-Sum Deduplication & Lexicographical Permutations
-- **Problems Solved:** 4 / 4
-- **Leaderboard Standing:** Top 20%
-- **Language:** C++
+<table>
+  <tr>
+    <td valign="top" width="60%">
+      <h3>Session Details</h3>
+      <ul>
+        <li><strong>Challenge:</strong> Commit 45 Challenge — takeUforward (TUF)</li>
+        <li><strong>Challenge Window:</strong> Jan 1 – Feb 14, 2027 (45 Days)</li>
+        <li><strong>Day:</strong> Day 2 of 45</li>
+        <li><strong>Date:</strong> Saturday, January 2, 2027</li>
+        <li><strong>Handle:</strong> <code>@suhaniyadav</code></li>
+        <li><strong>Topic Focus:</strong> Arrays — Two/Three Pointers, K-Sum Deduplication &amp; Lexicographical Permutations</li>
+        <li><strong>Problems Solved:</strong> 4 / 4</li>
+        <li><strong>Leaderboard Standing:</strong> Top 20%</li>
+        <li><strong>Language:</strong> C++</li>
+      </ul>
+    </td>
+    <td align="center" valign="middle" width="40%">
+      <img src="https://raw.githubusercontent.com/suhaniyadav-netizen/Commit45/media/day2-proof.png" alt="Commit 45 Day 2 Completion Proof Badge" width="230" />
+      <br />
+      <sub><strong>Day 2 Completion Proof</strong> • TUF Commit 45 (Top 20%)</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
